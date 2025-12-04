@@ -39,7 +39,7 @@ app.config['MAIL_SERVER'] = 'smtp.gmail.com'
 app.config['MAIL_PORT'] = 587
 app.config['MAIL_USE_TLS'] = True
 app.config['MAIL_USERNAME'] = 'unifiedfft@gmail.com'
-app.config['MAIL_PASSWORD'] = 'jpup uchj blon kkdn'  # Use App Password
+app.config['MAIL_PASSWORD'] = '##################'  # Use App Password
 app.config['MAIL_DEFAULT_SENDER'] = 'unifiedfft@gmail.com'  # Add this line
 mail = Mail(app)
 
